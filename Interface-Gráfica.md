@@ -36,10 +36,10 @@ Requisitos do software:
 * Persistência
 * Técnicos
 
-Bloco de notas -> requerimentos do cliente
-Caixa de papelão (?) no centro
-Relógio com o tempo restante
-Ícones das características selecionadas
+Bloco de notas -> requerimentos do cliente;
+Caixa de papelão (?) no centro;
+Relógio com o tempo restante;
+Ícones das características selecionadas.
 
 ESCOLHENDO AS CARACTERÍSTICAS:
 * IDEIA 1: podemos ter uma lista de vários ícones, e o jogador só poderá selecionar X
@@ -51,6 +51,6 @@ Depois de ter selecionado todas as características, a caixa se fecha e o produt
 
 ###Quinta tela (auxiliar) - Avaliação do cliente
 
-Classificação de qualidade (estrelas)
-Dinheiro recebido
-Experiência (nível atingido)
+Classificação de qualidade (estrelas);
+Dinheiro recebido;
+Experiência (nível atingido).
