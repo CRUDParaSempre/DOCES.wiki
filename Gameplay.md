@@ -28,21 +28,25 @@ A qualquer momento do desenvolvimento você poderá entregar o projeto final par
 
 Eventos aleatórios ao longo do desenvolvimento (com recompensas e prejuízos). Como por exemplo Hackatons, que podem ou não te dar um prêmio e aumentam seus pontos de credibilidade.
 
-TUTORIAL (1° FASE) : 
+###Controles
+
+O jogo irá utilizar como dispositivos de entrada o mouse e o teclado.
+
+###Condição de derrota
+
+Quando o jogador atingir uma credibilidade negativa. 
+
+###Condição de vitória
+
+Atingir nível máximo, ou seja, se tornar o melhor empreendedor do planeta.
+
+###Tutorial (1° fase): 
 
 No início, você possui pouca verba, apenas X golpinhos (G$) provenientes da sua mãe, poucos equipamentos, seu notebook positivo 3D. Seu primeiro e único cliente é sua própria mãe. Ela te passará uma lista de 6 requisitos, 3 funcionais e 3 não-funcionais. Por ser sua mãe ela não estipulou um prazo de entrega para seu sistema entretanto seus recursos iniciais não são infinitos. O seu desempenho no tutorial irá definir seus atributos para início real do jogo.
 
 Além de ambientar o jogador na interface gráfica do jogo o tutorial irá dar algumas dicas de como deveria ser o processo de desenvolvimento de um software. 
 
-CONDIÇÃO DE DERROTA
-
-Quando o jogador atingir uma credibilidade negativa. 
-
-CONDIÇÃO DE VITÓRIA
-
-Atingir nível máximo, ou seja, se tornar o melhor empreendedor do planeta.
-
-JOGO: 
+###Jogo
 
 Com o dinheiro ganho, você terá que gerir sua empresa, de forma que deixe o processo de desenvolvimento dos softwares mais eficiente. Ou seja, você poderá comprar equipamentos novos, contratar pessoas, “comprar mais tempo”, etc. 
 
@@ -50,7 +54,3 @@ Assim, novos clientes chegarão na sua empresa com seus requisitos listados. A d
 
 Com a lista de requisitos de seu cliente definida, você terá 6 etapas para desenvolver o software, onde você deverá selecionar apenas as características que achar que correspondem aos requisitos que seu cliente determinou (imagem).
 No final, você receberá uma avaliação do seu cliente. De acordo com a avaliação dele, você receberá uma quantidade de dinheiro e experiência. 
-
-CONTROLES
-
-O jogo irá utilizar como dispositivos de entrada o mouse e o teclado.
