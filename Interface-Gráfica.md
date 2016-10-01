@@ -16,6 +16,9 @@ Escolher habilidades (não é prioridade)
 Cenário: perspectiva isométrica. Quarto simples com alguns itens
 Vai ser alterável (não é prioridade)
 Itens iniciais: escrivaninha, computador, cadeira, porta, janela, relógio, quadro negro 
+
+<img src="http://homepages.dcc.ufmg.br/~amandasantos/engsoft/Sem%20t%edtulo.png" width="300">          <img src="http://homepages.dcc.ufmg.br/~amandasantos/engsoft/Sem%20t%edtulo2.png" width="240">
+
 Ícones: 
 * Botão “Loja” -> Nova tela onde será possível fazer compras de novos equipamentos 
 * Botão “Sair”
@@ -51,6 +54,8 @@ ESCOLHENDO AS CARACTERÍSTICAS:
 _Os equipamentos e os itens comprados servirão para aumentar a quantidade e a qualidade das opções que o jogador terá para criar o software. As pessoas contratadas e o “tempo extra” servirão para aumentar o tempo corrido._
 
 Depois de ter selecionado todas as características, a caixa se fecha e o produto fica pronto. E então, uma tela auxiliar de avaliação do cliente surge.
+
+<img src="http://homepages.dcc.ufmg.br/~amandasantos/engsoft/GDD%20(2).jpg" width="300">
 
 ###Quinta tela (auxiliar) - Avaliação do cliente
 
