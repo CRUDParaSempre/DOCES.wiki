@@ -1,0 +1,3 @@
+No início, você possui pouca verba, apenas X golpinhos (G$) provenientes da sua mãe, poucos equipamentos, seu notebook positivo 3D. Seu primeiro e único cliente é sua própria mãe. Ela te passará uma lista de 6 requisitos, 3 funcionais e 3 não-funcionais. Por ser sua mãe ela não estipulou um prazo de entrega para seu sistema entretanto seus recursos iniciais não são infinitos. O seu desempenho no tutorial irá definir seus atributos para início real do jogo.
+
+Além de ambientar o jogador na interface gráfica do jogo o tutorial irá dar algumas dicas de como deveria ser o processo de desenvolvimento de um software.
