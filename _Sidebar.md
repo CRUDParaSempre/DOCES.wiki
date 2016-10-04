@@ -1,4 +1,4 @@
-1. [Introduçao](https://github.com/CRUDParaSempre/DOCES/wiki/Minha-Empresop%C3%A9dia)
+1. [Introdução](https://github.com/CRUDParaSempre/DOCES/wiki/Minha-Empresop%C3%A9dia)
 2. [Gameplay](https://github.com/CRUDParaSempre/DOCES/wiki/Gameplay)
 3. [Interface gráfica](https://github.com/CRUDParaSempre/DOCES/wiki/Interface-Gr%C3%A1fica)
 4. [Tutorial](https://github.com/CRUDParaSempre/DOCES/wiki/Tutorial-(1%C2%B0-fase))
