@@ -1,20 +1,21 @@
 Terá X telas auxiliares para o processo de desenvolvimento (para satisfazer todos os X requisitos do cliente).
 
-* Requisitos do software:
-1. Funcionalidade
-1. Eficiência
-1. Confiabilidade
-1. Usabilidade
-1. Manutenibilidade
-1. Portabilidade
-1. Desempenho
-1. Persistência
-1. Técnicos
 
 * Bloco de notas -> requerimentos do cliente
 * Caixa de papelão no centro
 * Relógio com o tempo restante
 * Ícones das características selecionadas
+* Requisitos do software:
+
+1. Funcionalidade
+2. Eficiência
+3. Confiabilidade
+4. Usabilidade
+5. Manutenibilidade
+6. Portabilidade
+7. Desempenho
+8. Persistência
+9. Técnicos
 
 ESCOLHENDO AS CARACTERÍSTICAS:
 * IDEIA 1: podemos ter uma lista de vários ícones, e o jogador só poderá selecionar X
