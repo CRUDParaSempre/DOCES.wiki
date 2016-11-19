@@ -1,1 +1,1 @@
-Welcome to the DOCES wiki!
+Bem vindo a enciclopédia do jogo Minha Empresa! Veja ao lado os laços de navegação, clique em um, e aprenda um pouco sobre o nosso jogo!
