@@ -24,6 +24,18 @@ _http://creativecommons.org/licenses/by/3.0/_
 _Licensed under Creative Commons: By Attribution 3.0 License_
 _http://creativecommons.org/licenses/by/3.0/ _ 
 
+* "Menu Selection Click" NenadSimic
+_https://www.freesound.org/people/NenadSimic/sounds/171697/_
+
+* "Click" RADIY
+_http://freesound.org/people/RADIY/sounds/213148/_
+
+* "Wrong Buzzer" KevinVG207
+_https://www.freesound.org/people/KevinVG207/sounds/331912/_
+
+* "Correct" LittleRainySeasons
+_https://www.freesound.org/people/LittleRainySeasons/sounds/335908/_
+
 **Arte:**
 * Alguns ícones e vetores usados no jogo foram projetados por Freepik - Freepik.com
 
