@@ -5,4 +5,4 @@
 1. [Tutorial](https://github.com/CRUDParaSempre/DOCES/wiki/Tutorial-(1%C2%B0-fase))
 1. [O jogo](https://github.com/CRUDParaSempre/DOCES/wiki/O-jogo)
 1. [Tela de desenvolvimento](https://github.com/CRUDParaSempre/DOCES/wiki/Tela-de-desenvolvimento)
-1. [Tela auxiliar](https://github.com/CRUDParaSempre/DOCES/wiki/Tela-auxiliar-(Avalia%C3%A7%C3%A3o-do-cliente))
+1. [Tela auxiliar](https://github.com/CRUDParaSempre/DOCES/wiki/Avalia%C3%A7%C3%A3o-do-cliente)
