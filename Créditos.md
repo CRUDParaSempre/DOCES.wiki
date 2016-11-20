@@ -36,6 +36,9 @@ _https://www.freesound.org/people/KevinVG207/sounds/331912/_
 * "Correct" LittleRainySeasons
 _https://www.freesound.org/people/LittleRainySeasons/sounds/335908/_
 
+* "Pouring Glass of Wine from Bottle" by nebulousflynn
+_http://freesound.org/people/nebulousflynn/_
+
 **Arte:**
 * Alguns ícones e vetores usados no jogo foram projetados por Freepik - Freepik.com
 
